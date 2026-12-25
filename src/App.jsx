@@ -36,13 +36,10 @@ function App() {
     <div className="hero-buttons">
       <a href="#contact" className="btn">Contact Me</a>
       <a href="#projects" className="btn">View My Projects</a>
-      <a
-        href="/resume/Neha_Tomar_Resume.pdf"
-        className="btn"
-        download
-      >
-        Download Resume
-      </a>
+     
+       <a href="/resume/Neha_Tomar_Resume.pdf" download>
+  Download Resume
+</a>
     </div>
 
     <div className="social-links">
@@ -54,7 +51,7 @@ function App() {
 
   {/* Profile Photo */}
   <div className="hero-image">
-    <img src="src/public/image.png" alt="Neha Tomar" />
+   <img src="/images/profile.png" alt="Neha Tomar" />
   </div>
 
 </section>
